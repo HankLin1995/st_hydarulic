@@ -1,0 +1,6 @@
+streamlit==1.60.0
+altair
+folium
+streamlit-folium
+openpyxl
+pdfplumber
